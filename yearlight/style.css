@@ -4,3 +4,6 @@ h2 { font-size: 20px; margin-top: 32px; }
 .muted { color: #6b6880; font-size: 15px; }
 a { color: #a34a1c; }
 @media (prefers-color-scheme: dark) { body { color: #eeeaf8; background: #0c0c0d; } .muted { color: #a6a2bd; } a { color: #ffb36b; } }
+
+.shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 20px; margin: 8px -20px 0; padding: 16px 20px 20px; }
+.shots img { flex: 0 0 auto; width: 200px; height: auto; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28); }

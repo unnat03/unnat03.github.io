@@ -4,3 +4,8 @@ h2 { font-size: 20px; margin-top: 32px; }
 .muted { color: #6b6880; font-size: 15px; }
 a { color: #5b21c7; }
 @media (prefers-color-scheme: dark) { body { color: #eeeaf8; background: #16142a; } .muted { color: #a6a2bd; } a { color: #b794ff; } }
+
+.shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 20px; margin: 8px -20px 0; padding: 16px 20px 20px; }
+.shots img { flex: 0 0 auto; width: 200px; height: auto; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 4px 16px rgba(40, 20, 90, 0.18); }
+.store { display: inline-block; background: #000; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 24px; border-radius: 12px; }
+@media (prefers-color-scheme: dark) { .store { background: #fff; color: #000; } }
