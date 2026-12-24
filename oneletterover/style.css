@@ -7,3 +7,5 @@ a { color: #5b21c7; }
 
 .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 20px; margin: 8px -20px 0; padding: 16px 20px 20px; }
 .shots img { flex: 0 0 auto; width: 200px; height: auto; border-radius: 22px; scroll-snap-align: start; box-shadow: 0 4px 16px rgba(20, 40, 90, 0.18); }
+.store { display: inline-block; background: #000; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 24px; border-radius: 12px; }
+@media (prefers-color-scheme: dark) { .store { background: #fff; color: #000; } }
