@@ -1,0 +1,6 @@
+body { font: 17px/1.55 Futura, "Avenir Next", -apple-system, sans-serif; max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; color: #171717; background: #e3e2dc; }
+h1 { font-size: 34px; margin-bottom: 4px; }
+h2 { font-size: 21px; margin-top: 32px; }
+.muted { color: #5c5b57; font-size: 15px; }
+a { color: inherit; }
+@media (prefers-color-scheme: dark) { body { color: #e3e2dc; background: #171717; } .muted { color: #a3a29d; } }
